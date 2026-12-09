@@ -70,14 +70,14 @@ importers:
         version: 4.6.7
     devDependencies:
       '@fontsource/courier-prime':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@fontsource/im-fell-english':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@fontsource/literata':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -88,8 +88,8 @@ importers:
         specifier: 0.28.2
         version: 0.28.2
       preact:
-        specifier: 11.2.0
-        version: 11.2.0
+        specifier: 11.3.0
+        version: 11.3.0
       tsx:
         specifier: 4.23.15
         version: 4.23.15
@@ -285,14 +285,14 @@ packages:
   '@fastify/proxy-addr@5.1.3':
     resolution: {integrity: sha512-ptgIgB+abBNTs5lsKNvFaKMCauPaTOE6ZIjxJr3FxCLehmYQQKYGg4srwwNICR9QQlFrYw59jWAo+i9GalVCaw==}
 
-  '@fontsource/courier-prime@5.3.0':
-    resolution: {integrity: sha512-KIi1k4VG1Wv+/CGpb1AUpLkUuOAQA6zmvthqxOZGN0AV8BEgQgbK7qAtquv14zsBJAY1bb5BHIEbWVFLgENh0w==}
+  '@fontsource/courier-prime@5.3.1':
+    resolution: {integrity: sha512-IsBDcWOzJV5BeOjIN/kv0/DMTLWgRNidVXoR6lceeKNnUzQxQQ3vPgituqXqCAjts3iicyE9KT/hWBV6+JwdAw==}
 
-  '@fontsource/im-fell-english@5.3.0':
-    resolution: {integrity: sha512-FcgdWfY9WeUM2gQkfmwhn4Ed9LVtlll8LSSZvHfbsUrnHK5tHHnGg6BgwAfHogp52adU3eE89J/3B52qV3b+Vw==}
+  '@fontsource/im-fell-english@5.3.1':
+    resolution: {integrity: sha512-LkvGX4SjHjJlXCxLIybXiU+nAL1fL4WFOSKxJ5OAYQ9AP+QNHYGjSAEXebvCxDf0LXR4+eHtbnWlUqUPKzpFHw==}
 
-  '@fontsource/literata@5.3.0':
-    resolution: {integrity: sha512-9JGMT5+YfBK49thoMq9ASaMRJErHT4V4QuMhAEwKHRLreOsIMP2xP6ZRLhPJ0e6YlET+kjWTJuN7LAxt9/gWGQ==}
+  '@fontsource/literata@5.3.1':
+    resolution: {integrity: sha512-qcxAcxa/JMLbPHHGTV759HD3peVXKTB4pnfxnegSz1BbJwFs448zv8ek46nb5xHE349Ms1W0/L2ZmB8dz4OFag==}
 
   '@grpc/grpc-js@1.14.7':
     resolution: {integrity: sha512-W4W/fcBMGRVtG6dW2c7cw2mnpS3hvbBd+oQXjh2iYFTZDk1JJmcNqkM5KSaPubQpamlUUurrlb7G1s9NJeERmQ==}
@@ -1149,8 +1149,8 @@ packages:
     resolution: {integrity: sha512-9ZhXKM/rw350N1ovuWHbGxnGh/SNJ4cnxHiM0rxE4VN41wsg8P8zWn9hv/buK00RP4WvlOyr/RBDiptyxVbkZQ==}
     engines: {node: '>=0.10.0'}
 
-  preact@11.2.0:
-    resolution: {integrity: sha512-/HfHI/7N84e6GrWBJ3J280z3mLaRJiDcSvj/A+y/4AbLnND/1UlGHe1sR6oYuTGwId0nP7dqDU9OnLxMPZ7xBg==}
+  preact@11.3.0:
+    resolution: {integrity: sha512-wVrk8JgYg6prRFvdGssPI+ZDFNKc5sAlihtovQ/9ZiLYgqctQMGCzlXuPUeYuAO7WwjTPLhvsrD+xMrHZqdKfg==}
     peerDependencies:
       preact-render-to-string: '>=6.7.0'
     peerDependenciesMeta:
@@ -1504,11 +1504,11 @@ snapshots:
       '@fastify/forwarded': 3.1.2
       ipaddr.js: 2.5.0
 
-  '@fontsource/courier-prime@5.3.0': {}
+  '@fontsource/courier-prime@5.3.1': {}
 
-  '@fontsource/im-fell-english@5.3.0': {}
+  '@fontsource/im-fell-english@5.3.1': {}
 
-  '@fontsource/literata@5.3.0': {}
+  '@fontsource/literata@5.3.1': {}
 
   '@grpc/grpc-js@1.14.7':
     dependencies:
@@ -2280,7 +2280,7 @@ snapshots:
     dependencies:
       xtend: 4.0.2
 
-  preact@11.2.0: {}
+  preact@11.3.0: {}
 
   process-warning@5.1.1: {}
 
