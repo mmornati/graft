@@ -84,8 +84,8 @@ importers:
         specifier: ^0.29.9
         version: 0.29.9
       openai:
-        specifier: ^7.69.0
-        version: 7.69.0(google-auth-library@10.9.1)(undici@7.30.0)(ws@8.23.1)(zod@4.6.7)
+        specifier: ^7.71.0
+        version: 7.71.0(google-auth-library@10.9.1)(undici@7.30.0)(ws@8.23.1)(zod@4.6.7)
       pg:
         specifier: ^8.23.1
         version: 8.23.1
@@ -1485,8 +1485,8 @@ packages:
     resolution: {integrity: sha512-0eJJY6hXLGf1udHwfNftBqH+g73EU4B504nZeKpz1sYRKafAghwxEJunB2O7rDZkL4PGfsMVnTXZ2EjibbqcsA==}
     engines: {node: '>=14.0.0'}
 
-  openai@7.69.0:
-    resolution: {integrity: sha512-zFuA6A69+xt/V+y2GKjDjT8hIX4Rtlem+uWvVoQQnbaUwOpWqh8dVwzF+P15ca4uG7mo73jCiSMkWEx1c2lYsg==}
+  openai@7.71.0:
+    resolution: {integrity: sha512-kvKhj1q0VhpW+hL4ABELLvOrneaWuBQ16gtj+BvjMwz7vSWneZIwoR1Dhah/eEM7wtt9UuoiD6+BoV3tJbG8CA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -3103,7 +3103,7 @@ snapshots:
 
   on-exit-leak-free@2.1.2: {}
 
-  openai@7.69.0(google-auth-library@10.9.1)(undici@7.30.0)(ws@8.23.1)(zod@4.6.7):
+  openai@7.71.0(google-auth-library@10.9.1)(undici@7.30.0)(ws@8.23.1)(zod@4.6.7):
     optionalDependencies:
       google-auth-library: 10.9.1
       undici: 7.30.0
