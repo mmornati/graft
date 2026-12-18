@@ -38,9 +38,7 @@ export interface AllowList {
 }
 
 type Entry =
-  | { kind: "blank" }
-  | { kind: "id"; id: number; login?: string }
-  | { kind: "login"; login: string };
+  { kind: "blank" } | { kind: "id"; id: number; login?: string } | { kind: "login"; login: string };
 
 /** One line without its comment. Returns undefined when it is neither of the two formats. */
 function parseEntry(raw: string): Entry | undefined {

@@ -219,11 +219,7 @@ export interface CopilotProvider extends ProviderCommon {
 }
 
 export type LlmProvider =
-  | AnthropicProvider
-  | OpenAiCompatibleProvider
-  | VertexAiProvider
-  | CliProvider
-  | CopilotProvider;
+  AnthropicProvider | OpenAiCompatibleProvider | VertexAiProvider | CliProvider | CopilotProvider;
 
 /** `self-hosted` (the default) allows the CLI kinds; `hosted` refuses them. */
 export type Deployment = "hosted" | "self-hosted";

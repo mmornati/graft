@@ -26,11 +26,7 @@ export interface ResolvedField {
   commitSha?: string;
 }
 export type AuthorKindReason =
-  | "trailer"
-  | "bot_account"
-  | "configured_login"
-  | "agent_coauthor"
-  | "none";
+  "trailer" | "bot_account" | "configured_login" | "agent_coauthor" | "none";
 export interface ProvenanceResult {
   fields: Partial<Record<GraftField, ResolvedField>>;
   conflicts: Partial<Record<GraftField, string[]>>;

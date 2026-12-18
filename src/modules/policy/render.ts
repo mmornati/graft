@@ -31,11 +31,7 @@ import type {
 import type { Policy } from "../../policy/schema.js";
 
 export type PolicyOutcome =
-  | "would_approve"
-  | "would_require"
-  | "would_block"
-  | "no_policy"
-  | "policy_invalid";
+  "would_approve" | "would_require" | "would_block" | "no_policy" | "policy_invalid";
 
 export const POLICY_CHECK_NAME = "graft/policy";
 export const MAX_TITLE_CHARS = 200;
