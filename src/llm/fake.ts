@@ -13,8 +13,7 @@ import {
 } from "./types.js";
 
 export type FakeReply =
-  | { json: unknown; usage?: Partial<LlmUsage>; model?: string }
-  | { failure: LlmFailure };
+  { json: unknown; usage?: Partial<LlmUsage>; model?: string } | { failure: LlmFailure };
 
 export type FakeHandler = (req: LlmRequest, i: number) => FakeReply | Promise<FakeReply>;
 

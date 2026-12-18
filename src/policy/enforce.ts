@@ -9,11 +9,7 @@ import type { Constraint, PolicyVerdict } from "./evaluate.js";
 
 /** Why a team could not be verified. An unverified team contributes no approver. */
 export type Unverified =
-  | "no_permission"
-  | "owner_not_org"
-  | "team_not_found"
-  | "team_unreadable"
-  | "check_limit";
+  "no_permission" | "owner_not_org" | "team_not_found" | "team_unreadable" | "check_limit";
 
 export interface ApproverFacts {
   /** Current approvers with write access or more (D2), login order. */

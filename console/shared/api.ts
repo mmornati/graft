@@ -5,11 +5,7 @@
 export type RiskClass = "trivial" | "logic" | "sensitive";
 export type VerifierStatus = "agree" | "disagree" | "error" | "skipped";
 export type PolicyOutcome =
-  | "would_approve"
-  | "would_require"
-  | "would_block"
-  | "no_policy"
-  | "policy_invalid";
+  "would_approve" | "would_require" | "would_block" | "no_policy" | "policy_invalid";
 export type Mode = "report" | "enforce";
 
 export interface Me {

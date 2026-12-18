@@ -27,8 +27,7 @@ export const validRevokeReason = (s: string): boolean =>
   /^[^\p{Cc}\p{Cf}\u2028\u2029]{1,200}$/u.test(s) && s.trim() !== "";
 
 export type IssueResult =
-  | { ok: true; token: string; id: string; expiresAt: Date }
-  | { ok: false; message: string };
+  { ok: true; token: string; id: string; expiresAt: Date } | { ok: false; message: string };
 
 export async function issueToken(
   db: Db,

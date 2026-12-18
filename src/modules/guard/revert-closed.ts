@@ -24,13 +24,7 @@ export const revertClosedSchema = z.object({
 export type RevertClosedData = z.infer<typeof revertClosedSchema>;
 
 export type RevertClosedOutcome =
-  | "disabled"
-  | "inactive"
-  | "no_event"
-  | "open"
-  | "reverted"
-  | "revert_closed"
-  | "settled";
+  "disabled" | "inactive" | "no_event" | "open" | "reverted" | "revert_closed" | "settled";
 
 export async function revertClosed(
   data: RevertClosedData,

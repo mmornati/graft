@@ -31,8 +31,7 @@ export function duration(seconds: number): string {
 }
 
 export type Confirmation =
-  | { reason: "next_commit"; nextSha: string }
-  | { reason: "window"; windowSeconds: number };
+  { reason: "next_commit"; nextSha: string } | { reason: "window"; windowSeconds: number };
 
 export type AutoMergeView =
   | { on: true; risk?: RiskClass | undefined }

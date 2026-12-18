@@ -49,12 +49,7 @@ export const trackSchema = z.object({
 export type TrackData = z.infer<typeof trackSchema>;
 
 export type TrackOutcome =
-  | "disabled"
-  | "inactive"
-  | "not_default_branch"
-  | "rewound"
-  | "known"
-  | "tracked";
+  "disabled" | "inactive" | "not_default_branch" | "rewound" | "known" | "tracked";
 
 interface ListedCommit {
   sha: string;
