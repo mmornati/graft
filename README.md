@@ -262,8 +262,6 @@ No more code steps are planned for Phase 1. What is left is done by people: regi
 
 ### Graft on this repository
 
-Graft reviews its own pull requests in report mode. Its policy is [`graft.yaml`](graft.yaml): the safety core (GitHub writes, webhooks, modes, policy, guard, MCP, audit, deployment) is `sensitive` and needs a human, trivial changes would be auto-approved, agents may never touch secrets, and the guard watches only the CI job `check`. The repository is public, so the runbook keeps `policy_mode` in report (step 7 D10). Agents working here add `Graft-*` trailers as [CLAUDE.md](CLAUDE.md) asks.
-
 ## Repository layout
 
 ```text
