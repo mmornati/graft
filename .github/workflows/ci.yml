@@ -87,7 +87,7 @@ jobs:
       - run: pnpm test:unit
       - run: pnpm eval:ci
       - run: pnpm graft policy schema --check
-      - run: for f in graft.yaml docs/examples/graft.yaml docs/pilots/graft.*.yaml; do pnpm graft policy check "$f" || exit 1; done
+      - run: for f in docs/examples/graft.yaml docs/pilots/graft.*.yaml; do pnpm graft policy check "$f" || exit 1; done
       - run: pnpm build
 
   integration:

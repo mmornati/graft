@@ -9,8 +9,8 @@ taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
 - **A bug or a small fix:** open an issue or go straight to a pull request.
 - **A new feature, or a change to the safety core** (`src/github/`, `src/webhooks/`, `src/modes/`,
   `src/policy/`, `src/guard/`, `src/mcp/`, the audit log, the migrations, the workflows): open an
-  issue first, so the design is agreed before you write code. [`graft.yaml`](graft.yaml) lists these
-  paths; a change to them always needs a maintainer's review.
+  issue first, so the design is agreed before you write code. A change to them always needs a
+  maintainer's review.
 
 ## Setup
 
@@ -64,22 +64,10 @@ still bind:
 - Add or update tests with a behavior change, and the docs with a user-visible one. Add a line under
   **Unreleased** in [CHANGELOG.md](CHANGELOG.md) for anything an operator or user would notice.
 - Update `.env.example` and [docs/configuration.md](docs/configuration.md) when you add a setting.
-- Graft reviews its own pull requests in report mode: expect a Graft comment and three neutral
-  check runs on yours. They inform the reviewer and never block.
 
 ### Changes written with a coding agent
 
-Agent-written changes are welcome, and Graft should know about them. End each such commit message
-(or the pull request description) with the provenance trailers, as [CLAUDE.md](CLAUDE.md) and
-[docs/features/provenance.md](docs/features/provenance.md) describe:
-
-```text
-Graft-Agent: <the agent, for example claude-code>
-Graft-Model: <the model id>
-Graft-Task: <an issue reference such as #42, when there is one>
-```
-
-Never invent a `Graft-Session` value. You remain responsible for a change an agent wrote for you:
+Agent-written changes are welcome. You remain responsible for a change an agent wrote for you:
 read it before you open the pull request.
 
 ## License of contributions
